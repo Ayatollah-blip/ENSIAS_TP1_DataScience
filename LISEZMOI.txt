@@ -1,0 +1,41 @@
+M114 — Data Science et analytique des données · TP01 : prise en main de Python et pandas
+===========================================================================================
+
+Contenu du kit
+--------------
+  TP01_enonce.pdf      Énoncé du TP
+  TP01_depart.ipynb    Carnet à compléter (les ... sont à remplacer)
+  requirements.txt     Bibliothèques du module, versions fixées (sert pour tous les TP)
+  day.csv, hour.csv    Bike Sharing (UCI) : locations de vélos, par jour et par heure
+  Readme.txt           Documentation d'origine de Bike Sharing (utile pour la question Q5)
+  AirQualityUCI.csv    Air Quality (UCI) : étude de cas
+
+AVANT la séance (30 min)
+------------------------
+  1. Installer Python 3.12 et VS Code (extensions Python et Jupyter).
+     Détail selon votre système : section 0 de l'énoncé.
+  2. Décompresser ce kit dans un dossier M114/ et ouvrir ce dossier dans VS Code.
+  3. Dans le terminal de VS Code :
+       Windows        : py -3.12 -m venv .venv
+                        .venv\Scripts\activate
+       macOS / Linux  : python3 -m venv .venv
+                        source .venv/bin/activate
+       Puis (tous)    : pip install -r requirements.txt
+  4. Ouvrir TP01_depart.ipynb, choisir le noyau .venv (bouton « Select Kernel »)
+     et exécuter la première cellule (Maj + Entrée) : elle doit afficher la version de pandas.
+
+En cas de blocage : tableau « Problème fréquent » de la section 0, ou Google Colab (secours).
+
+À rendre
+--------
+  - TP01_depart.ipynb complété et exécuté de bout en bout, déposé sur le LMS.
+  - Section 1 du carnet etude_de_cas.ipynb (questions C1 à C4).
+
+Sources des données (licence CC BY 4.0, UCI Machine Learning Repository)
+-------------------------------------------------------------------------
+  Bike Sharing (id 275) : Fanaee-T H., Gama J. (2014). Event labeling combining ensemble
+    detectors and background knowledge. Progress in Artificial Intelligence, 2(2-3), 113-127.
+    doi:10.1007/s13748-013-0040-3
+  Air Quality (id 360) : De Vito S. et al. (2008). On field calibration of an electronic nose
+    for benzene estimation in an urban pollution monitoring scenario. Sensors and Actuators B:
+    Chemical, 129(2), 750-757. doi:10.1016/j.snb.2007.09.060
